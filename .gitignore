@@ -1,0 +1,70 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# Build files
+dist/
+build/
+
+# Editor
+.vscode/
+.venv/
+frontend/
+upload_package/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+
+@"
+
+# Old frontend and duplicate package
+/frontend/
+/upload_package/
+
+# Backend secrets and temporary files
+backend/.env
+backend/__pycache__/
+backend/*.db
+"@ | Add-Content .gitignore
+
+@"
+
+/frontend/
+/upload_package/
+.venv/
+backend/.env
+backend/*.db
+backend/__pycache__/
+__pycache__/
+*.py[cod]
+node_modules/
+.next/
+"@ | Add-Content .gitignore
+_pycache_/
+*.py[cod]
