@@ -71,9 +71,14 @@ app = FastAPI(
     version="1.0.0"
 )
 
+# FIXED CORS CONFIGURATION
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://mediguard-ai-seven.vercel.app/login"],
+    allow_origins=[
+        "https://mediguard-ai-seven.vercel.app",
+        "http://localhost:3000",
+        "http://localhost:3001"
+    ],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
